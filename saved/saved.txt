@@ -524,5 +524,8 @@ https://lnkd.in/p/dXtXWipm
 modern observability
 https://lnkd.in/p/d8iUZbvW
 
+books:
+https://www.linkedin.com/feed/update/urn:li:activity:7536331278774657042?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7536331278774657042%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
+
 arch pattern
 https://www.linkedin.com/feed/update/urn:li:activity:7536052091975331841?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7536052091975331841%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
