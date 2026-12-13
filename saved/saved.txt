@@ -532,3 +532,6 @@ https://www.linkedin.com/feed/update/urn:li:activity:7536052091975331841?updateE
 
 devops concepts
 https://www.linkedin.com/feed/update/urn:li:activity:7537487397547225089?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7537487397547225089%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
+
+system design concepts
+https://www.linkedin.com/feed/update/urn:li:activity:7537424014483415040?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7537424014483415040%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
