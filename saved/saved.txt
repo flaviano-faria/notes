@@ -547,3 +547,6 @@ https://www.linkedin.com/feed/update/urn:li:activity:7538626617707819009?updateE
 
 AI Foundational papers
 https://www.linkedin.com/feed/update/urn:li:activity:7538596232102039552?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7538596232102039552%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
+
+System design 99 lines
+https://lnkd.in/p/dvfBbK7P
