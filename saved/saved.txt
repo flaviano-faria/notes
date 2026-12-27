@@ -569,3 +569,6 @@ https://www.linkedin.com/feed/update/urn:li:activity:7541477641112027137?updateE
 
 microservices resilience patterns
 https://lnkd.in/p/d3dsB2kw
+
+architeture decision
+https://lnkd.in/p/duJJhKMi
