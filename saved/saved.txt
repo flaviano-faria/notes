@@ -582,3 +582,6 @@ https://lnkd.in/p/dBZWvetz
 
 10 AI repos
 https://www.linkedin.com/feed/update/urn:li:activity:7543639891117764608?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7543639891117764608%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
+
+Open AI repos
+https://www.linkedin.com/feed/update/urn:li:activity:7543635929446465536?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7543635929446465536%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
