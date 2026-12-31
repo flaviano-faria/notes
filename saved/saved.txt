@@ -594,3 +594,6 @@ https://www.linkedin.com/feed/update/urn:li:activity:7544396073079951360?updateE
 
 50 engineering blogs
 https://www.linkedin.com/feed/update/urn:li:activity:7544329848169844737?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7544329848169844737%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
+
+AI terms
+https://www.linkedin.com/feed/update/urn:li:activity:7542218629468069890?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7542218629468069890%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
