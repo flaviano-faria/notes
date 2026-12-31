@@ -588,3 +588,6 @@ https://www.linkedin.com/feed/update/urn:li:activity:7543635929446465536?updateE
 
 20 agent coding concepts
 https://www.linkedin.com/feed/update/urn:li:activity:7543645559522504704?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7543645559522504704%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
+
+software engineering books
+https://www.linkedin.com/feed/update/urn:li:activity:7544396073079951360?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7544396073079951360%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29
